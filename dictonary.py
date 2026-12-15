@@ -15,15 +15,12 @@ student["city"] = "Bangalore"
 print(student)
 
 
+student = {
+    "name": "Rahul",
+    "subjects": ["Python", "SQL", "Linux"],
+    "marks": [85, 90, 88]
+}
 
-# text count
-
-text = "python programming"
-
-count = {}
-
-for char in text:
-    if char != " ":
-        count[char] = count.get(char, 0) + 1
-
-print(count)
+print(student["subjects"])
+print(student["subjects"][0])
+print(student["marks"][2])
